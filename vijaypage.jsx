@@ -5,3 +5,4 @@ function VijayHome(){
         </h1>
     )
 }
+export default VijayHome;
